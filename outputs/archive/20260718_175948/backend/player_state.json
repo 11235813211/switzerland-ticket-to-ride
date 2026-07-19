@@ -1,0 +1,62 @@
+{
+  "Elaina": {
+    "0": {
+      "locked": {
+        "kept": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "discarded": []
+      },
+      "pending": [],
+      "must_keep": 2
+    },
+    "1": {
+      "locked": {
+        "kept": [],
+        "discarded": []
+      },
+      "pending": [
+        6,
+        7,
+        8
+      ],
+      "must_keep": 1
+    }
+  },
+  "Julie": {
+    "0": {
+      "locked": {
+        "kept": [],
+        "discarded": []
+      },
+      "pending": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "must_keep": 2
+    }
+  },
+  "Trent": {
+    "0": {
+      "locked": {
+        "kept": [],
+        "discarded": []
+      },
+      "pending": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "must_keep": 2
+    }
+  }
+}

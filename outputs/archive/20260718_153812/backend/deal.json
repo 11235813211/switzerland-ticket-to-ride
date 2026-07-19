@@ -1,0 +1,259 @@
+{
+  "config": {
+    "tickets_per_player": 5,
+    "tickets_min": 2,
+    "draw_tickets": 3,
+    "draw_tickets_min": 1
+  },
+  "players": [
+    "Trent",
+    "Julie",
+    "Courtney"
+  ],
+  "ticket_map": {
+    "Trent": [
+      17,
+      83,
+      92,
+      51,
+      66,
+      89,
+      29,
+      61
+    ],
+    "Julie": [
+      95,
+      88,
+      69,
+      23,
+      5
+    ],
+    "Courtney": [
+      77,
+      76,
+      60,
+      30,
+      94
+    ]
+  },
+  "deck": [
+    82,
+    25,
+    22,
+    6,
+    47,
+    8,
+    31,
+    78,
+    57,
+    13,
+    55,
+    68,
+    62,
+    1,
+    93,
+    46,
+    50,
+    100,
+    39,
+    79,
+    64,
+    27,
+    54,
+    98,
+    74,
+    99,
+    81,
+    85,
+    44,
+    4,
+    71,
+    26,
+    65,
+    11,
+    15,
+    18,
+    9,
+    38,
+    48,
+    73,
+    0,
+    87,
+    41,
+    10,
+    75,
+    56,
+    53,
+    34,
+    58,
+    45,
+    40,
+    90,
+    28,
+    52,
+    97,
+    3,
+    33,
+    7,
+    2,
+    12,
+    35,
+    24,
+    21,
+    42,
+    84,
+    43,
+    86,
+    96,
+    80,
+    19,
+    63,
+    59,
+    36,
+    37,
+    91,
+    14,
+    20,
+    49,
+    67,
+    72,
+    16,
+    70,
+    32
+  ],
+  "set_aside": [],
+  "ticket_details": {
+    "Trent": [
+      {
+        "display_num": 1,
+        "board_index": 17,
+        "from": "Arolla",
+        "to": "Bern",
+        "points": 8
+      },
+      {
+        "display_num": 2,
+        "board_index": 83,
+        "from": "Neuenburg",
+        "to": "Winterthur",
+        "points": 11
+      },
+      {
+        "display_num": 3,
+        "board_index": 92,
+        "from": "Baden",
+        "to": "Andermatt",
+        "points": 7
+      },
+      {
+        "display_num": 4,
+        "board_index": 51,
+        "from": "St. Moritz",
+        "to": "Rapperswil-Jona",
+        "points": 10
+      },
+      {
+        "display_num": 5,
+        "board_index": 66,
+        "from": "Chur",
+        "to": "Olten",
+        "points": 11
+      },
+      {
+        "display_num": 6,
+        "board_index": 89,
+        "from": "Basel",
+        "to": "Zermatt",
+        "points": 14
+      },
+      {
+        "display_num": 7,
+        "board_index": 29,
+        "from": "Fiesch",
+        "to": "Freiburg",
+        "points": 7
+      },
+      {
+        "display_num": 8,
+        "board_index": 61,
+        "from": "Val M\u00fcstair",
+        "to": "Thun",
+        "points": 18
+      }
+    ],
+    "Julie": [
+      {
+        "display_num": 1,
+        "board_index": 95,
+        "from": "Schaffhausen",
+        "to": "Meiringen",
+        "points": 9
+      },
+      {
+        "display_num": 2,
+        "board_index": 88,
+        "from": "Porrentruy",
+        "to": "Schaffhausen",
+        "points": 10
+      },
+      {
+        "display_num": 3,
+        "board_index": 69,
+        "from": "Breil-Brigels",
+        "to": "Aarau",
+        "points": 8
+      },
+      {
+        "display_num": 4,
+        "board_index": 23,
+        "from": "Zermatt",
+        "to": "Poschiavo",
+        "points": 17
+      },
+      {
+        "display_num": 5,
+        "board_index": 5,
+        "from": "Lausanne",
+        "to": "Porrentruy",
+        "points": 8
+      }
+    ],
+    "Courtney": [
+      {
+        "display_num": 1,
+        "board_index": 77,
+        "from": "Altdorf",
+        "to": "St. Gallen",
+        "points": 8
+      },
+      {
+        "display_num": 2,
+        "board_index": 76,
+        "from": "Meiringen",
+        "to": "Kreuzlingen",
+        "points": 10
+      },
+      {
+        "display_num": 3,
+        "board_index": 60,
+        "from": "Val M\u00fcstair",
+        "to": "Aarau",
+        "points": 16
+      },
+      {
+        "display_num": 4,
+        "board_index": 30,
+        "from": "Fiesch",
+        "to": "Zug",
+        "points": 8
+      },
+      {
+        "display_num": 5,
+        "board_index": 94,
+        "from": "Winterthur",
+        "to": "Breil-Brigels",
+        "points": 7
+      }
+    ]
+  }
+}

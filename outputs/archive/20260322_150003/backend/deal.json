@@ -1,0 +1,237 @@
+{
+  "config": {
+    "tickets_per_player": 5,
+    "tickets_min": 2,
+    "draw_tickets": 3,
+    "draw_tickets_min": 1
+  },
+  "players": [
+    "Trent",
+    "Julie",
+    "Courtney"
+  ],
+  "ticket_map": {
+    "Trent": [
+      7,
+      87,
+      52,
+      54,
+      50
+    ],
+    "Julie": [
+      42,
+      60,
+      71,
+      65,
+      10
+    ],
+    "Courtney": [
+      43,
+      18,
+      75,
+      26,
+      88
+    ]
+  },
+  "deck": [
+    12,
+    38,
+    91,
+    19,
+    2,
+    4,
+    99,
+    62,
+    83,
+    79,
+    76,
+    11,
+    57,
+    41,
+    89,
+    35,
+    15,
+    55,
+    58,
+    72,
+    67,
+    24,
+    69,
+    96,
+    95,
+    78,
+    74,
+    13,
+    61,
+    28,
+    59,
+    73,
+    82,
+    63,
+    81,
+    0,
+    45,
+    77,
+    70,
+    25,
+    46,
+    29,
+    6,
+    47,
+    97,
+    90,
+    1,
+    22,
+    84,
+    16,
+    14,
+    56,
+    5,
+    80,
+    51,
+    30,
+    93,
+    98,
+    37,
+    21,
+    20,
+    32,
+    64,
+    94,
+    3,
+    8,
+    44,
+    39,
+    17,
+    48,
+    53,
+    34,
+    49,
+    92,
+    86,
+    33,
+    40,
+    68,
+    66,
+    27,
+    23,
+    31,
+    85,
+    9,
+    36
+  ],
+  "set_aside": [],
+  "ticket_details": {
+    "Trent": [
+      {
+        "display_num": 1,
+        "board_index": 7,
+        "from": "Vevey",
+        "to": "Luzern",
+        "points": 11
+      },
+      {
+        "display_num": 2,
+        "board_index": 87,
+        "from": "Olten",
+        "to": "Lausanne",
+        "points": 11
+      },
+      {
+        "display_num": 3,
+        "board_index": 52,
+        "from": "Zernez",
+        "to": "Glarus",
+        "points": 8
+      },
+      {
+        "display_num": 4,
+        "board_index": 54,
+        "from": "Val M\u00fcstair",
+        "to": "Baden",
+        "points": 15
+      },
+      {
+        "display_num": 5,
+        "board_index": 50,
+        "from": "Poschiavo",
+        "to": "Breil-Brigels",
+        "points": 7
+      }
+    ],
+    "Julie": [
+      {
+        "display_num": 1,
+        "board_index": 42,
+        "from": "Bregaglia",
+        "to": "Glarus",
+        "points": 7
+      },
+      {
+        "display_num": 2,
+        "board_index": 60,
+        "from": "Chur",
+        "to": "Bern",
+        "points": 12
+      },
+      {
+        "display_num": 3,
+        "board_index": 71,
+        "from": "Lauterbrunnen",
+        "to": "Zurich",
+        "points": 8
+      },
+      {
+        "display_num": 4,
+        "board_index": 65,
+        "from": "Breil-Brigels",
+        "to": "Aarau",
+        "points": 8
+      },
+      {
+        "display_num": 5,
+        "board_index": 10,
+        "from": "Martigny",
+        "to": "Neuenburg",
+        "points": 9
+      }
+    ],
+    "Courtney": [
+      {
+        "display_num": 1,
+        "board_index": 43,
+        "from": "Bregaglia",
+        "to": "Zug",
+        "points": 10
+      },
+      {
+        "display_num": 2,
+        "board_index": 18,
+        "from": "Zermatt",
+        "to": "Biel",
+        "points": 10
+      },
+      {
+        "display_num": 3,
+        "board_index": 75,
+        "from": "Glarus",
+        "to": "Lugano",
+        "points": 9
+      },
+      {
+        "display_num": 4,
+        "board_index": 26,
+        "from": "Locarno",
+        "to": "Winterthur",
+        "points": 11
+      },
+      {
+        "display_num": 5,
+        "board_index": 88,
+        "from": "Aarau",
+        "to": "Lauterbrunnen",
+        "points": 9
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+Courtney:
+- num: 1
+  city_a: Seattle
+  city_b: New York
+  points: 22
+- num: 2
+  city_a: Denver
+  city_b: Pittsburgh
+  points: 11
+- num: 3
+  city_a: Winnipeg
+  city_b: Little Rock
+  points: 11
+- num: 4
+  city_a: Denver
+  city_b: El Paso
+  points: 4
+Trent:
+- num: 1
+  city_a: Boston
+  city_b: Miami
+  points: 12
+- num: 2
+  city_a: Dallas
+  city_b: New York
+  points: 11
+- num: 3
+  city_a: Duluth
+  city_b: El Paso
+  points: 10
+- num: 4
+  city_a: Chicago
+  city_b: New Orleans
+  points: 7
+Julie:
+- num: 1
+  city_a: Portland
+  city_b: Nashville
+  points: 17
+- num: 2
+  city_a: Vancouver
+  city_b: Santa Fe
+  points: 13
+- num: 3
+  city_a: Sault St Marie
+  city_b: Oklahoma City
+  points: 9
+- num: 4
+  city_a: Duluth
+  city_b: Houston
+  points: 8
+Elaina:
+- num: 1
+  city_a: Vancouver
+  city_b: Montreal
+  points: 20
+- num: 2
+  city_a: Los Angeles
+  city_b: Chicago
+  points: 16
+- num: 3
+  city_a: Chicago
+  city_b: Santa Fe
+  points: 9
+- num: 4
+  city_a: Kansas City
+  city_b: Houston
+  points: 5

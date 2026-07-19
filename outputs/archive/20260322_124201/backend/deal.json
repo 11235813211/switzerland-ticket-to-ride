@@ -1,0 +1,237 @@
+{
+  "config": {
+    "tickets_per_player": 5,
+    "tickets_min": 2,
+    "draw_tickets": 3,
+    "draw_tickets_min": 1
+  },
+  "players": [
+    "Trent",
+    "Julie",
+    "Courtney"
+  ],
+  "ticket_map": {
+    "Trent": [
+      9,
+      65,
+      42,
+      91,
+      41
+    ],
+    "Julie": [
+      70,
+      1,
+      50,
+      78,
+      15
+    ],
+    "Courtney": [
+      73,
+      56,
+      55,
+      72,
+      10
+    ]
+  },
+  "deck": [
+    19,
+    31,
+    30,
+    87,
+    2,
+    12,
+    52,
+    68,
+    43,
+    93,
+    13,
+    97,
+    0,
+    89,
+    6,
+    37,
+    61,
+    66,
+    25,
+    92,
+    90,
+    99,
+    77,
+    4,
+    46,
+    36,
+    23,
+    62,
+    76,
+    16,
+    8,
+    54,
+    57,
+    7,
+    94,
+    85,
+    80,
+    26,
+    51,
+    71,
+    75,
+    38,
+    3,
+    24,
+    86,
+    17,
+    47,
+    29,
+    35,
+    45,
+    18,
+    49,
+    39,
+    63,
+    32,
+    98,
+    58,
+    88,
+    28,
+    27,
+    34,
+    95,
+    22,
+    11,
+    48,
+    60,
+    53,
+    67,
+    82,
+    96,
+    14,
+    44,
+    74,
+    33,
+    21,
+    83,
+    84,
+    64,
+    59,
+    40,
+    5,
+    79,
+    81,
+    20,
+    69
+  ],
+  "set_aside": [],
+  "ticket_details": {
+    "Trent": [
+      {
+        "display_num": 1,
+        "board_index": 9,
+        "from": "Vevey",
+        "to": "Fiesch",
+        "points": 0
+      },
+      {
+        "display_num": 2,
+        "board_index": 65,
+        "from": "Breil-Brigels",
+        "to": "Aarau",
+        "points": 0
+      },
+      {
+        "display_num": 3,
+        "board_index": 42,
+        "from": "Bregaglia",
+        "to": "Glarus",
+        "points": 0
+      },
+      {
+        "display_num": 4,
+        "board_index": 91,
+        "from": "Zurich",
+        "to": "Bern",
+        "points": 0
+      },
+      {
+        "display_num": 5,
+        "board_index": 41,
+        "from": "Rheinwald",
+        "to": "Saanen",
+        "points": 0
+      }
+    ],
+    "Julie": [
+      {
+        "display_num": 1,
+        "board_index": 70,
+        "from": "Lauterbrunnen",
+        "to": "Neuenburg",
+        "points": 0
+      },
+      {
+        "display_num": 2,
+        "board_index": 1,
+        "from": "Geneva",
+        "to": "Zurich",
+        "points": 0
+      },
+      {
+        "display_num": 3,
+        "board_index": 50,
+        "from": "Poschiavo",
+        "to": "Breil-Brigels",
+        "points": 0
+      },
+      {
+        "display_num": 4,
+        "board_index": 78,
+        "from": "Neuenburg",
+        "to": "Rapperswil-Jona",
+        "points": 0
+      },
+      {
+        "display_num": 5,
+        "board_index": 15,
+        "from": "Arolla",
+        "to": "Bern",
+        "points": 0
+      }
+    ],
+    "Courtney": [
+      {
+        "display_num": 1,
+        "board_index": 73,
+        "from": "Meiringen",
+        "to": "Kreuzlingen",
+        "points": 0
+      },
+      {
+        "display_num": 2,
+        "board_index": 56,
+        "from": "Val M\u00fcstair",
+        "to": "Bregaglia",
+        "points": 0
+      },
+      {
+        "display_num": 3,
+        "board_index": 55,
+        "from": "Val M\u00fcstair",
+        "to": "Thun",
+        "points": 0
+      },
+      {
+        "display_num": 4,
+        "board_index": 72,
+        "from": "Meiringen",
+        "to": "Yverdon-les-Bains",
+        "points": 0
+      },
+      {
+        "display_num": 5,
+        "board_index": 10,
+        "from": "Martigny",
+        "to": "Neuenburg",
+        "points": 0
+      }
+    ]
+  }
+}

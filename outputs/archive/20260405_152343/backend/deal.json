@@ -1,0 +1,238 @@
+{
+  "config": {
+    "tickets_per_player": 5,
+    "tickets_min": 2,
+    "draw_tickets": 3,
+    "draw_tickets_min": 1
+  },
+  "players": [
+    "Trent",
+    "Julie",
+    "Courtney"
+  ],
+  "ticket_map": {
+    "Trent": [
+      96,
+      61,
+      75,
+      17,
+      87
+    ],
+    "Julie": [
+      69,
+      63,
+      7,
+      30,
+      34
+    ],
+    "Courtney": [
+      77,
+      51,
+      40,
+      12,
+      64
+    ]
+  },
+  "deck": [
+    52,
+    42,
+    10,
+    97,
+    91,
+    80,
+    93,
+    29,
+    43,
+    99,
+    66,
+    86,
+    14,
+    28,
+    56,
+    89,
+    23,
+    49,
+    62,
+    0,
+    11,
+    33,
+    83,
+    39,
+    5,
+    26,
+    59,
+    4,
+    57,
+    46,
+    18,
+    85,
+    71,
+    22,
+    19,
+    44,
+    9,
+    81,
+    72,
+    53,
+    98,
+    13,
+    54,
+    100,
+    50,
+    67,
+    94,
+    82,
+    68,
+    24,
+    36,
+    74,
+    92,
+    21,
+    84,
+    20,
+    79,
+    65,
+    3,
+    27,
+    90,
+    60,
+    32,
+    48,
+    16,
+    6,
+    88,
+    2,
+    31,
+    70,
+    58,
+    25,
+    95,
+    15,
+    55,
+    78,
+    41,
+    37,
+    1,
+    35,
+    76,
+    73,
+    8,
+    47,
+    38,
+    45
+  ],
+  "set_aside": [],
+  "ticket_details": {
+    "Trent": [
+      {
+        "display_num": 1,
+        "board_index": 96,
+        "from": "Schaffhausen",
+        "to": "Thun",
+        "points": 11
+      },
+      {
+        "display_num": 2,
+        "board_index": 61,
+        "from": "Val M\u00fcstair",
+        "to": "Thun",
+        "points": 18
+      },
+      {
+        "display_num": 3,
+        "board_index": 75,
+        "from": "Meiringen",
+        "to": "Yverdon-les-Bains",
+        "points": 10
+      },
+      {
+        "display_num": 4,
+        "board_index": 17,
+        "from": "Arolla",
+        "to": "Bern",
+        "points": 8
+      },
+      {
+        "display_num": 5,
+        "board_index": 87,
+        "from": "Porrentruy",
+        "to": "Meiringen",
+        "points": 9
+      }
+    ],
+    "Julie": [
+      {
+        "display_num": 1,
+        "board_index": 69,
+        "from": "Breil-Brigels",
+        "to": "Aarau",
+        "points": 8
+      },
+      {
+        "display_num": 2,
+        "board_index": 63,
+        "from": "Valsot",
+        "to": "Appenzell",
+        "points": 10
+      },
+      {
+        "display_num": 3,
+        "board_index": 7,
+        "from": "Vevey",
+        "to": "Luzern",
+        "points": 11
+      },
+      {
+        "display_num": 4,
+        "board_index": 30,
+        "from": "Fiesch",
+        "to": "Zug",
+        "points": 8
+      },
+      {
+        "display_num": 5,
+        "board_index": 34,
+        "from": "Locarno",
+        "to": "Val M\u00fcstair",
+        "points": 12
+      }
+    ],
+    "Courtney": [
+      {
+        "display_num": 1,
+        "board_index": 77,
+        "from": "Altdorf",
+        "to": "St. Gallen",
+        "points": 8
+      },
+      {
+        "display_num": 2,
+        "board_index": 51,
+        "from": "St. Moritz",
+        "to": "Rapperswil-Jona",
+        "points": 10
+      },
+      {
+        "display_num": 3,
+        "board_index": 40,
+        "from": "Lugano",
+        "to": "Vevey",
+        "points": 17
+      },
+      {
+        "display_num": 4,
+        "board_index": 12,
+        "from": "Martigny",
+        "to": "Biel",
+        "points": 10
+      },
+      {
+        "display_num": 5,
+        "board_index": 64,
+        "from": "Valsot",
+        "to": "Altdorf",
+        "points": 11
+      }
+    ]
+  }
+}

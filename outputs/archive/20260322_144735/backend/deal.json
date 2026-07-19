@@ -1,0 +1,237 @@
+{
+  "config": {
+    "tickets_per_player": 5,
+    "tickets_min": 2,
+    "draw_tickets": 3,
+    "draw_tickets_min": 1
+  },
+  "players": [
+    "Trent",
+    "Julie",
+    "Courtney"
+  ],
+  "ticket_map": {
+    "Trent": [
+      0,
+      92,
+      85,
+      6,
+      91
+    ],
+    "Julie": [
+      89,
+      32,
+      38,
+      23,
+      30
+    ],
+    "Courtney": [
+      45,
+      74,
+      14,
+      52,
+      98
+    ]
+  },
+  "deck": [
+    51,
+    3,
+    20,
+    10,
+    82,
+    44,
+    96,
+    13,
+    8,
+    93,
+    99,
+    37,
+    70,
+    72,
+    88,
+    53,
+    81,
+    4,
+    59,
+    94,
+    11,
+    34,
+    15,
+    49,
+    29,
+    61,
+    64,
+    75,
+    12,
+    68,
+    67,
+    9,
+    80,
+    77,
+    97,
+    46,
+    1,
+    35,
+    86,
+    7,
+    57,
+    40,
+    95,
+    65,
+    18,
+    28,
+    16,
+    41,
+    26,
+    79,
+    24,
+    47,
+    36,
+    56,
+    83,
+    17,
+    87,
+    78,
+    66,
+    19,
+    50,
+    25,
+    33,
+    43,
+    54,
+    42,
+    69,
+    73,
+    31,
+    84,
+    22,
+    76,
+    60,
+    2,
+    55,
+    90,
+    62,
+    39,
+    5,
+    71,
+    21,
+    58,
+    27,
+    63,
+    48
+  ],
+  "set_aside": [],
+  "ticket_details": {
+    "Trent": [
+      {
+        "display_num": 1,
+        "board_index": 0,
+        "from": "Geneva",
+        "to": "Bern",
+        "points": 0
+      },
+      {
+        "display_num": 2,
+        "board_index": 92,
+        "from": "Zurich",
+        "to": "Vevey",
+        "points": 0
+      },
+      {
+        "display_num": 3,
+        "board_index": 85,
+        "from": "Basel",
+        "to": "Zermatt",
+        "points": 0
+      },
+      {
+        "display_num": 4,
+        "board_index": 6,
+        "from": "Lausanne",
+        "to": "Biel",
+        "points": 0
+      },
+      {
+        "display_num": 5,
+        "board_index": 91,
+        "from": "Zurich",
+        "to": "Bern",
+        "points": 0
+      }
+    ],
+    "Julie": [
+      {
+        "display_num": 1,
+        "board_index": 89,
+        "from": "Aarau",
+        "to": "Chur",
+        "points": 0
+      },
+      {
+        "display_num": 2,
+        "board_index": 32,
+        "from": "Bellinzona",
+        "to": "Baden",
+        "points": 0
+      },
+      {
+        "display_num": 3,
+        "board_index": 38,
+        "from": "Lugano",
+        "to": "Chur",
+        "points": 0
+      },
+      {
+        "display_num": 4,
+        "board_index": 23,
+        "from": "Fiesch",
+        "to": "Bellinzona",
+        "points": 0
+      },
+      {
+        "display_num": 5,
+        "board_index": 30,
+        "from": "Biasca",
+        "to": "Thun",
+        "points": 0
+      }
+    ],
+    "Courtney": [
+      {
+        "display_num": 1,
+        "board_index": 45,
+        "from": "St. Moritz",
+        "to": "Rapperswil-Jona",
+        "points": 0
+      },
+      {
+        "display_num": 2,
+        "board_index": 74,
+        "from": "Altdorf",
+        "to": "St. Gallen",
+        "points": 0
+      },
+      {
+        "display_num": 3,
+        "board_index": 14,
+        "from": "Sion",
+        "to": "Bern",
+        "points": 0
+      },
+      {
+        "display_num": 4,
+        "board_index": 52,
+        "from": "Zernez",
+        "to": "Glarus",
+        "points": 0
+      },
+      {
+        "display_num": 5,
+        "board_index": 98,
+        "from": "St. Gallen",
+        "to": "Basel",
+        "points": 0
+      }
+    ]
+  }
+}

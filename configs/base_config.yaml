@@ -1,0 +1,61 @@
+# ============================================================
+# Ticket to Ride — Fair Deal Configuration
+# ============================================================
+
+board: boards/usa.yaml
+
+players:
+  - Courtney
+  - Trent
+  - Julie
+  - Elaina
+
+tickets: 4 # dealt per player; must keep >= floor(tickets/2)
+tickets_min: 2
+
+# ── Scoring ─────────────────────────────────────────────
+unused_train_value: 2.3
+track_length_difficulty_baseline: 0.85
+longest_train_slope: 3
+
+# ── Quality gradients ──────────────────────────────────
+# Each gradient does two things:
+#   1. Weights the metric in each player's fairness score
+#      (optimizer equalizes fairness across players)
+#   2. Pushes the deal toward better overall quality
+#      (higher gradient = stronger directional preference)
+# Set to 0 to ignore a metric entirely.
+#
+# contestation_gradient  — route-overlap penalty per train car
+#   0 = ignore, 0.3–1.0 = mild, 1–3 = strong avoidance
+#   Higher → optimizer avoids deals where players compete for routes
+contestation_gradient: 0
+
+# compatibility_gradient — ticket incompatibility (extra trains to
+#   complete both tickets beyond their solo costs)
+#   0 = ignore, 0.3–1.0 = mild, 1–3 = strong preference for synergy
+#   Higher → optimizer prefers deals with geographically compatible tickets
+compatibility_gradient: 3
+
+# compatibility_skew_gradient — rewards lopsided compatibility
+#   (one great pair + one bad pair > all mediocre pairs)
+#   0 = ignore, 0.1–0.5 = typical
+compatibility_skew_gradient: 0
+
+# ticket_points_gradient — average face value of dealt tickets
+#   0 = ignore, 0.3–1.0 = mild, 1–3 = strong
+#   Higher → optimizer prefers deals with higher-value tickets
+ticket_points_gradient: 0
+
+# ── Random deck generation ───────────────────────────────────
+# Generates a fresh deck instead of the board's standard tickets.
+random_tickets: false
+random_tickets_count: 40
+
+# ── Output & optimizer ───────────────────────────────────────
+iterations: 1000 # more = better balance
+seed: null # integer for reproducible deals; null = random
+
+# ── Further Draws ───────────────────────────────────────
+extra_draw_num: 3
+extra_draw_min_select: 1

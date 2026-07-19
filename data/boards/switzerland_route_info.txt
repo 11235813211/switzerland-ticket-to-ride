@@ -1,0 +1,76 @@
+All routes between all cities are allowed EXCEPT those that are colinear.
+
+Colinear cities means that the line from city A to city B passes in a certain radius of city B. That radius is: 0.25" (given that the dimensions of the switzerland.jpg are 2' by 3').
+
+Notably, there are a few exceptions when the euclidean length between two cities doesn't determine the number of trains required for that route. I have put down all of these (although please understand a few caveats).
+
+Here are pairs that are known -- THESE ARE ALL FLAT:
+ - [Lugano, Bellinzona, 2]
+ - [Lugano, Locarno, 2]
+ - [Locarno, Bellinzona, 1]
+ - [Biasca, Bellinzona, 1]
+ - [Breil/Brigels, Chur, 2]
+ - [Glarus, Chur, 6]
+ - [Lauterbrunnen, Meiringen, 3]
+ - [Lauterbrunnen, Thun, 3]
+ - [Martigny, Sion, 2]
+ - [Sion, Visp, 3]
+ - [Visp, Fiesch, 1]
+ - [Chur, Appenzell, 5]
+ - [Glarus, Rapperswil-Jona, 3]
+ - [Glarus, Appenzell, 5]
+ - [Zug, Glarus, 5]
+ - [Glarus, Kreuzlingen, 6]
+ - [Glarus, St. Gallen, 5]
+ - [Glarus, Winterthur, 5]
+ - [Fribourg, Lauterbrunnen]
+ - [Rapperswil-Jona, Chur, 7]
+ - [Meiringen, Luzern, 4]
+ - [Altdorf, Luzern, 2]
+ - [Altdorf, Zug, 2]
+ - [Geneva, Lausanne, 5]
+ - [Meiringen, Altdorf, 6]
+ - [Meiringen, Thun, 5]
+ - [Meiringen, Fribourg, 8]
+ - [Neuenburg, Porrentruy, 4]
+ - [Geneva, Yverdon-les-bains, 8]
+ - [Geneva, Fribourg, 10]
+ - [Porrentruy, Basel, 4]
+ - [Basel, Schaffhausen, 8]
+ - [Schaffhausen, Kreuzlingen, 3]
+ - [Baden, Schaffhausen]
+
+ These are known but mountainous:
+ - [Locarno, Bellinzona, 2]
+ - [Biasca, Andermatt, 3]
+ - [Locarno, Andermatt, 4]
+ - [Bellinzona, Rheinwald, 4]
+ - [Biasca, Rheinwald, 3]
+ - [Rheinwald, Bregaglia, 3]
+ - [Rheinwald, St. Moritz, 3]
+ - [St. Moritz, Poschiavo, 2]
+ - [Bregaglia, Poschiavo, 3]
+ - [St. Moritz, Val Müstair, 4]
+ - [Zernez, Poschiavo, 4]
+ - [Poschiavo, Valsot, 6]
+ - [Chur, Valsot, 6]
+ - [Fiesch, Locarno, 6]
+ - [Locarno, Lauterbrunnen, 7]
+ - [Locarno, Meiringen, 6]
+ - [Valsot, Val Müstair, 2]
+ - [Poschiavo, Val Müstair, 5]
+ - [Fiesch, Biasca, 6]
+ - [Appenzell, Valsot, 10]
+ - [Glarus, Valsot, 10]
+ - [Rheinwald, Val Müstair, 8]
+ - [Breil/Brigels, Bregaglia, 6]
+ - [Appenzell, Zernez, 8]
+
+Make every other pair simply based on the euclidean distance between the points. MAKE SURE TO ELIMINATE COLINEAR PAIRS.
+
+However, there's one catch. Sometimes the direct euclidean distance goes outside of switzerland. Like Zermatt - Lugano, or Bellinzona - Poschiavo, or Valsot - Appenzell. ANYTHING (BESIDES THOSE PRESCRIBED ABOVE) THAT GO OUTSIDE OF SWITZERLAND ARE NOT ALOUD.
+
+The way I want you to generate the number of trains for a route is as follows:
+ n = floor((length - 0.5")/1.1")
+
+Write all pairs into switzerland.yaml.

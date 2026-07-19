@@ -1,0 +1,259 @@
+{
+  "config": {
+    "tickets_per_player": 5,
+    "tickets_min": 2,
+    "draw_tickets": 3,
+    "draw_tickets_min": 1
+  },
+  "players": [
+    "Trent",
+    "Julie",
+    "Courtney"
+  ],
+  "ticket_map": {
+    "Trent": [
+      98,
+      89,
+      51,
+      17,
+      22,
+      13,
+      39,
+      37
+    ],
+    "Julie": [
+      56,
+      14,
+      99,
+      91,
+      75
+    ],
+    "Courtney": [
+      97,
+      74,
+      57,
+      10,
+      50
+    ]
+  },
+  "deck": [
+    60,
+    94,
+    93,
+    46,
+    3,
+    36,
+    18,
+    58,
+    32,
+    77,
+    88,
+    67,
+    70,
+    92,
+    30,
+    90,
+    48,
+    11,
+    21,
+    4,
+    43,
+    5,
+    45,
+    61,
+    81,
+    8,
+    62,
+    53,
+    100,
+    72,
+    42,
+    87,
+    66,
+    85,
+    86,
+    55,
+    31,
+    23,
+    25,
+    19,
+    9,
+    2,
+    84,
+    1,
+    38,
+    26,
+    34,
+    82,
+    52,
+    16,
+    40,
+    64,
+    44,
+    7,
+    54,
+    41,
+    79,
+    73,
+    6,
+    33,
+    69,
+    15,
+    35,
+    63,
+    80,
+    59,
+    76,
+    95,
+    68,
+    12,
+    96,
+    20,
+    28,
+    24,
+    29,
+    78,
+    65,
+    0,
+    83,
+    49,
+    71,
+    47,
+    27
+  ],
+  "set_aside": [],
+  "ticket_details": {
+    "Trent": [
+      {
+        "display_num": 1,
+        "board_index": 98,
+        "from": "St. Gallen",
+        "to": "Basel",
+        "points": 10
+      },
+      {
+        "display_num": 2,
+        "board_index": 89,
+        "from": "Basel",
+        "to": "Zermatt",
+        "points": 14
+      },
+      {
+        "display_num": 3,
+        "board_index": 51,
+        "from": "St. Moritz",
+        "to": "Rapperswil-Jona",
+        "points": 10
+      },
+      {
+        "display_num": 4,
+        "board_index": 17,
+        "from": "Arolla",
+        "to": "Bern",
+        "points": 8
+      },
+      {
+        "display_num": 5,
+        "board_index": 22,
+        "from": "Zermatt",
+        "to": "Chur",
+        "points": 12
+      },
+      {
+        "display_num": 6,
+        "board_index": 13,
+        "from": "Martigny",
+        "to": "Rapperswil-Jona",
+        "points": 15
+      },
+      {
+        "display_num": 7,
+        "board_index": 39,
+        "from": "Bellinzona",
+        "to": "Freiburg",
+        "points": 13
+      },
+      {
+        "display_num": 8,
+        "board_index": 37,
+        "from": "Biasca",
+        "to": "Saanen",
+        "points": 12
+      }
+    ],
+    "Julie": [
+      {
+        "display_num": 1,
+        "board_index": 56,
+        "from": "Poschiavo",
+        "to": "Breil-Brigels",
+        "points": 7
+      },
+      {
+        "display_num": 2,
+        "board_index": 14,
+        "from": "Sion",
+        "to": "Locarno",
+        "points": 12
+      },
+      {
+        "display_num": 3,
+        "board_index": 99,
+        "from": "St. Gallen",
+        "to": "Yverdon-les-Bains",
+        "points": 17
+      },
+      {
+        "display_num": 4,
+        "board_index": 91,
+        "from": "Aarau",
+        "to": "Lauterbrunnen",
+        "points": 9
+      },
+      {
+        "display_num": 5,
+        "board_index": 75,
+        "from": "Meiringen",
+        "to": "Yverdon-les-Bains",
+        "points": 10
+      }
+    ],
+    "Courtney": [
+      {
+        "display_num": 1,
+        "board_index": 97,
+        "from": "Kreuzlingen",
+        "to": "Thun",
+        "points": 12
+      },
+      {
+        "display_num": 2,
+        "board_index": 74,
+        "from": "Lauterbrunnen",
+        "to": "Zurich",
+        "points": 8
+      },
+      {
+        "display_num": 3,
+        "board_index": 57,
+        "from": "Zernez",
+        "to": "Meiringen",
+        "points": 11
+      },
+      {
+        "display_num": 4,
+        "board_index": 10,
+        "from": "Martigny",
+        "to": "Neuenburg",
+        "points": 9
+      },
+      {
+        "display_num": 5,
+        "board_index": 50,
+        "from": "Bregaglia",
+        "to": "Porrentruy",
+        "points": 19
+      }
+    ]
+  }
+}

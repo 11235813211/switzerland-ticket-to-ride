@@ -1,0 +1,10 @@
+players:
+  - Trent
+  - Julie
+  - Courtney
+
+tickets: 5 # number of tickets dealt at beginning
+tickets_min: 2 # minimum number to keep
+
+draw_tickets: 3 # number of tickets drawn when drawing
+draw_tickets_min: 1 # number of tickets to keep when drawing

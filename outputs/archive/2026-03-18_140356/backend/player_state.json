@@ -1,0 +1,247 @@
+{
+  "timestamp": "2026-03-18T14:03:56.686847",
+  "board": "USA (Original)",
+  "deviation": 0.06731360843624323,
+  "iterations": 1000,
+  "players": [
+    {
+      "name": "Courtney",
+      "tickets": [
+        {
+          "num": 1,
+          "city_a": "Seattle",
+          "city_b": "New York",
+          "points": 22
+        },
+        {
+          "num": 2,
+          "city_a": "Portland",
+          "city_b": "Phoenix",
+          "points": 11
+        },
+        {
+          "num": 3,
+          "city_a": "Chicago",
+          "city_b": "Santa Fe",
+          "points": 9
+        },
+        {
+          "num": 4,
+          "city_a": "Kansas City",
+          "city_b": "Houston",
+          "points": 5
+        }
+      ],
+      "tree_result": {
+        "edges_used": 10,
+        "total_cars": 38,
+        "unused_trains": 7,
+        "track_points": 76,
+        "ticket_points": 42,
+        "longest_path": 25,
+        "longest_train_bonus": 1.875,
+        "total_score": 127.9289584723218,
+        "completed": [
+          "Seattle \u2192 New York (22pts)",
+          "Chicago \u2192 Santa Fe (9pts)",
+          "Portland \u2192 Phoenix (11pts)"
+        ],
+        "dropped": [
+          "Kansas City \u2192 Houston (5pts)"
+        ]
+      },
+      "metrics": {
+        "unused_train_points": 16.099999999999998,
+        "route_points": 76.0,
+        "ticket_points": 42.0,
+        "longest_train_points": 2.926829268292683,
+        "contestation_score": -0.0,
+        "avg_dealt_tickets": 0.0,
+        "compatibility_score": -0.0,
+        "compatibility_skew": 0.0,
+        "difficulty_points": 67.9539584723218,
+        "raw_points": 134.1,
+        "fairness_points": 128.9807877406145
+      }
+    },
+    {
+      "name": "Trent",
+      "tickets": [
+        {
+          "num": 1,
+          "city_a": "San Francisco",
+          "city_b": "Atlanta",
+          "points": 17
+        },
+        {
+          "num": 2,
+          "city_a": "Montreal",
+          "city_b": "Atlanta",
+          "points": 9
+        },
+        {
+          "num": 3,
+          "city_a": "Sault St Marie",
+          "city_b": "Oklahoma City",
+          "points": 9
+        },
+        {
+          "num": 4,
+          "city_a": "Duluth",
+          "city_b": "Houston",
+          "points": 8
+        }
+      ],
+      "tree_result": {
+        "edges_used": 9,
+        "total_cars": 39,
+        "unused_trains": 6,
+        "track_points": 84,
+        "ticket_points": 25,
+        "longest_path": 39,
+        "longest_train_bonus": 10.0,
+        "total_score": 123.25980370886319,
+        "completed": [
+          "San Francisco \u2192 Atlanta (17pts)",
+          "Duluth \u2192 Houston (8pts)"
+        ],
+        "dropped": [
+          "Montreal \u2192 Atlanta (9pts)",
+          "Sault St Marie \u2192 Oklahoma City (9pts)"
+        ]
+      },
+      "metrics": {
+        "unused_train_points": 13.799999999999999,
+        "route_points": 84.0,
+        "ticket_points": 25.0,
+        "longest_train_points": 15.609756097560975,
+        "contestation_score": -0.0,
+        "avg_dealt_tickets": 0.0,
+        "compatibility_score": -0.0,
+        "compatibility_skew": 0.0,
+        "difficulty_points": 74.45980370886319,
+        "raw_points": 122.8,
+        "fairness_points": 128.86955980642415
+      }
+    },
+    {
+      "name": "Julie",
+      "tickets": [
+        {
+          "num": 1,
+          "city_a": "Calgary",
+          "city_b": "Phoenix",
+          "points": 13
+        },
+        {
+          "num": 2,
+          "city_a": "Toronto",
+          "city_b": "Miami",
+          "points": 10
+        },
+        {
+          "num": 3,
+          "city_a": "Sault St Marie",
+          "city_b": "Nashville",
+          "points": 8
+        },
+        {
+          "num": 4,
+          "city_a": "Helena",
+          "city_b": "Los Angeles",
+          "points": 8
+        }
+      ],
+      "tree_result": {
+        "edges_used": 4,
+        "total_cars": 16,
+        "unused_trains": 29,
+        "track_points": 28,
+        "ticket_points": 21,
+        "longest_path": 16,
+        "longest_train_bonus": 10.0,
+        "total_score": 123.41014544763749,
+        "completed": [
+          "Helena \u2192 Los Angeles (8pts)",
+          "Calgary \u2192 Phoenix (13pts)"
+        ],
+        "dropped": [
+          "Toronto \u2192 Miami (10pts)",
+          "Sault St Marie \u2192 Nashville (8pts)"
+        ]
+      },
+      "metrics": {
+        "unused_train_points": 66.69999999999999,
+        "route_points": 28.0,
+        "ticket_points": 21.0,
+        "longest_train_points": 15.609756097560975,
+        "contestation_score": -0.0,
+        "avg_dealt_tickets": 0.0,
+        "compatibility_score": -0.0,
+        "compatibility_skew": 0.0,
+        "difficulty_points": 25.710145447637498,
+        "raw_points": 115.69999999999999,
+        "fairness_points": 129.01990154519848
+      }
+    },
+    {
+      "name": "Elaina",
+      "tickets": [
+        {
+          "num": 1,
+          "city_a": "Portland",
+          "city_b": "Nashville",
+          "points": 17
+        },
+        {
+          "num": 2,
+          "city_a": "Winnipeg",
+          "city_b": "Houston",
+          "points": 12
+        },
+        {
+          "num": 3,
+          "city_a": "Calgary",
+          "city_b": "Salt Lake City",
+          "points": 7
+        },
+        {
+          "num": 4,
+          "city_a": "Denver",
+          "city_b": "El Paso",
+          "points": 4
+        }
+      ],
+      "tree_result": {
+        "edges_used": 10,
+        "total_cars": 40,
+        "unused_trains": 5,
+        "track_points": 80,
+        "ticket_points": 40,
+        "longest_path": 35,
+        "longest_train_bonus": 3.75,
+        "total_score": 126.9422085144121,
+        "completed": [
+          "Calgary \u2192 Salt Lake City (7pts)",
+          "Winnipeg \u2192 Houston (12pts)",
+          "Portland \u2192 Nashville (17pts)",
+          "Denver \u2192 El Paso (4pts)"
+        ],
+        "dropped": []
+      },
+      "metrics": {
+        "unused_train_points": 11.5,
+        "route_points": 80.0,
+        "ticket_points": 40.0,
+        "longest_train_points": 5.853658536585366,
+        "contestation_score": -0.0,
+        "avg_dealt_tickets": 0.0,
+        "compatibility_score": -0.0,
+        "compatibility_skew": 0.0,
+        "difficulty_points": 71.6922085144121,
+        "raw_points": 131.5,
+        "fairness_points": 129.04586705099746
+      }
+    }
+  ]
+}

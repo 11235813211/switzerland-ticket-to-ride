@@ -1,0 +1,207 @@
+# ============================================================
+# Ticket to Ride — USA Board Definition
+# ============================================================
+# This file defines the board graph (routes between cities)
+# and the standard destination ticket deck for the USA map.
+#
+# To create a custom board, copy this file, rename it, and
+# set  board: path/to/your_board.yaml  in deal_config.yaml.
+#
+# Double-track routes are listed ONCE with  double: true  and
+# both colors separated by /.  In 4–5 player games both tracks
+# are open, so the dealer software discounts these corridors in
+# the overlap score.
+# ============================================================
+
+name: "USA (Original)"
+
+# ── Routes ───────────────────────────────────────────────────
+# Each entry: [CityA, CityB, length, is_double, color(s), terrain]
+# Colors separated by / for double-track routes (e.g. green/pink).
+routes:
+  # ── Pacific Northwest ────────────────────────────────────────
+  - [Vancouver, Seattle, 1, true, gray, flat]
+  - [Vancouver, Calgary, 3, false, gray, flat]
+  - [Seattle, Portland, 1, true, gray, flat]
+  - [Seattle, Calgary, 4, false, gray, flat]
+  - [Seattle, Helena, 6, false, yellow, flat]
+  - [Portland, San Francisco, 5, true, green/pink, flat]
+  - [Portland, Salt Lake City, 6, false, blue, flat]
+
+  # ── California / Southwest ──────────────────────────────────
+  - [San Francisco, Salt Lake City, 5, true, orange/white, flat]
+  - [San Francisco, Los Angeles, 3, true, pink/yellow, flat]
+  - [Los Angeles, Las Vegas, 2, false, gray, flat]
+  - [Los Angeles, Phoenix, 3, false, gray, flat]
+  - [Los Angeles, El Paso, 6, false, black, flat]
+  - [Las Vegas, Salt Lake City, 3, false, orange, flat]
+  - [Phoenix, Denver, 5, false, white, flat]
+  - [Phoenix, Santa Fe, 3, false, gray, flat]
+  - [Phoenix, El Paso, 3, false, gray, flat]
+
+  # ── Rockies / Mountain West ─────────────────────────────────
+  - [Salt Lake City, Helena, 3, false, pink, flat]
+  - [Salt Lake City, Denver, 3, true, red/yellow, flat]
+  - [Helena, Winnipeg, 4, false, blue, flat]
+  - [Helena, Duluth, 6, false, orange, flat]
+  - [Helena, Omaha, 5, false, red, flat]
+  - [Helena, Denver, 4, false, green, flat]
+  - [Calgary, Helena, 4, false, gray, flat]
+  - [Calgary, Winnipeg, 6, false, white, flat]
+
+  # ── Plains / Central ────────────────────────────────────────
+  - [Denver, Omaha, 4, false, pink, flat]
+  - [Denver, Kansas City, 4, true, black/orange, flat]
+  - [Denver, Oklahoma City, 4, false, red, flat]
+  - [Denver, Santa Fe, 2, false, gray, flat]
+  - [El Paso, Santa Fe, 2, false, gray, flat]
+  - [El Paso, Oklahoma City, 5, false, yellow, flat]
+  - [El Paso, Dallas, 4, false, red, flat]
+  - [El Paso, Houston, 6, false, green, flat]
+  - [Santa Fe, Oklahoma City, 3, false, blue, flat]
+  - [Oklahoma City, Kansas City, 2, false, gray, flat]
+  - [Oklahoma City, Dallas, 2, true, gray, flat]
+  - [Oklahoma City, Little Rock, 2, false, gray, flat]
+  - [Kansas City, Omaha, 1, true, gray, flat]
+  - [Kansas City, Saint Louis, 2, true, blue/pink, flat]
+
+  # ── South / Gulf ────────────────────────────────────────────
+  - [Dallas, Houston, 1, true, gray, flat]
+  - [Dallas, Little Rock, 2, false, gray, flat]
+  - [Houston, New Orleans, 2, false, gray, flat]
+  - [Little Rock, New Orleans, 3, false, green, flat]
+  - [Little Rock, Nashville, 3, false, white, flat]
+  - [Little Rock, Saint Louis, 2, false, gray, flat]
+  - [New Orleans, Atlanta, 4, true, yellow/orange, flat]
+  - [New Orleans, Miami, 6, false, red, flat]
+
+  # ── Midwest ─────────────────────────────────────────────────
+  - [Omaha, Chicago, 4, false, blue, flat]
+  - [Omaha, Duluth, 2, true, gray, flat]
+  - [Duluth, Winnipeg, 4, false, black, flat]
+  - [Duluth, Sault St Marie, 3, false, gray, flat]
+  - [Duluth, Toronto, 6, false, pink, flat]
+  - [Duluth, Chicago, 3, false, red, flat]
+  - [Winnipeg, Sault St Marie, 6, false, gray, flat]
+  - [Chicago, Saint Louis, 2, true, white/green, flat]
+  - [Chicago, Pittsburgh, 3, true, orange/black, flat]
+  - [Chicago, Toronto, 4, false, white, flat]
+  - [Saint Louis, Pittsburgh, 5, false, green, flat]
+  - [Saint Louis, Nashville, 2, false, gray, flat]
+
+  # ── Southeast ───────────────────────────────────────────────
+  - [Nashville, Pittsburgh, 4, false, yellow, flat]
+  - [Nashville, Raleigh, 3, false, black, flat]
+  - [Nashville, Atlanta, 1, true, gray, flat]
+  - [Atlanta, Raleigh, 2, true, gray, flat]
+  - [Atlanta, Charleston, 2, false, gray, flat]
+  - [Atlanta, Miami, 5, false, blue, flat]
+  - [Miami, Charleston, 4, false, pink, flat]
+
+  # ── Mid-Atlantic / Northeast ─────────────────────────────────
+  - [Raleigh, Charleston, 2, false, gray, flat]
+  - [Raleigh, Washington, 2, true, gray, flat]
+  - [Raleigh, Pittsburgh, 2, false, gray, flat]
+  - [Pittsburgh, Washington, 2, true, gray, flat]
+  - [Pittsburgh, New York, 2, true, white/green, flat]
+  - [Pittsburgh, Toronto, 2, true, gray, flat]
+  - [Washington, New York, 2, true, orange/black, flat]
+  - [New York, Boston, 2, true, yellow/red, flat]
+  - [New York, Montreal, 3, false, blue, flat]
+  - [Toronto, Montreal, 3, false, gray, flat]
+  - [Toronto, Sault St Marie, 2, false, gray, flat]
+  - [Montreal, Boston, 2, true, gray, flat]
+  - [Montreal, Sault St Marie, 5, false, black, flat]
+# ── Standard destination tickets ─────────────────────────────
+# Each entry: [CityA, CityB, points]
+tickets:
+  - [Los Angeles, New York, 21]
+  - [Seattle, New York, 22]
+  - [Vancouver, Montreal, 20]
+  - [Los Angeles, Miami, 20]
+  - [Portland, Nashville, 17]
+
+  - [San Francisco, Atlanta, 17]
+  - [Los Angeles, Chicago, 16]
+  - [Montreal, New Orleans, 13]
+  - [Vancouver, Santa Fe, 13]
+  - [Calgary, Phoenix, 13]
+
+  - [Boston, Miami, 12]
+  - [Winnipeg, Houston, 12]
+  - [Dallas, New York, 11]
+  - [Portland, Phoenix, 11]
+  - [Denver, Pittsburgh, 11]
+
+  - [Winnipeg, Little Rock, 11]
+  - [Duluth, El Paso, 10]
+  - [Toronto, Miami, 10]
+  - [Chicago, Santa Fe, 9]
+  - [Montreal, Atlanta, 9]
+
+  - [Sault St Marie, Oklahoma City, 9]
+  - [Seattle, Los Angeles, 9]
+  - [Duluth, Houston, 8]
+  - [Sault St Marie, Nashville, 8]
+  - [Helena, Los Angeles, 8]
+
+  - [Chicago, New Orleans, 7]
+  - [Calgary, Salt Lake City, 7]
+  - [New York, Atlanta, 6]
+  - [Kansas City, Houston, 5]
+  - [Denver, El Paso, 4]
+
+# ── Standard destination tickets ─────────────────────────────
+track_points:
+  - { 1: 1 }
+  - { 2: 2 }
+  - { 3: 4 }
+  - { 4: 7 }
+  - { 5: 10 }
+  - { 6: 15 }
+
+# ── Board image ──────────────────────────────────────────────
+# Path to a board image file (absolute, or relative to this yaml).
+# Used to generate per-player route maps in the HTML output files.
+board_image: data/images/usa.jpg
+
+# ── City pixel coordinates ───────────────────────────────────
+# Pixel positions on the board image above.  Used to draw route
+# lines between ticket endpoint cities.
+city_coords:
+  - { city: Montreal, x: 1269, y: 121 }
+  - { city: Calgary, x: 341, y: 128 }
+  - { city: Winnipeg, x: 659, y: 143 }
+  - { city: Vancouver, x: 157, y: 153 }
+  - { city: Boston, x: 1369, y: 205 }
+  - { city: Sault St Marie, x: 998, y: 213 }
+  - { city: Seattle, x: 152, y: 231 }
+  - { city: Toronto, x: 1152, y: 244 }
+  - { city: Portland, x: 121, y: 302 }
+  - { city: Duluth, x: 818, y: 307 }
+  - { city: New York, x: 1296, y: 310 }
+  - { city: Helena, x: 483, y: 315 }
+  - { city: Pittsburgh, x: 1177, y: 374 }
+  - { city: Chicago, x: 991, y: 395 }
+  - { city: Omaha, x: 775, y: 437 }
+  - { city: Washington, x: 1307, y: 438 }
+  - { city: Salt Lake City, x: 381, y: 490 }
+  - { city: Kansas City, x: 804, y: 509 }
+  - { city: Saint Louis, x: 928, y: 511 }
+  - { city: Raleigh, x: 1224, y: 533 }
+  - { city: Denver, x: 566, y: 535 }
+  - { city: Nashville, x: 1060, y: 566 }
+  - { city: San Francisco, x: 101, y: 581 }
+  - { city: Atlanta, x: 1131, y: 616 }
+  - { city: Charleston, x: 1264, y: 626 }
+  - { city: Oklahoma City, x: 776, y: 632 }
+  - { city: Little Rock, x: 904, y: 638 }
+  - { city: Las Vegas, x: 303, y: 646 }
+  - { city: Santa Fe, x: 556, y: 663 }
+  - { city: Los Angeles, x: 211, y: 729 }
+  - { city: Phoenix, x: 381, y: 738 }
+  - { city: Dallas, x: 804, y: 757 }
+  - { city: El Paso, x: 548, y: 791 }
+  - { city: New Orleans, x: 994, y: 796 }
+  - { city: Houston, x: 862, y: 813 }
+  - { city: Miami, x: 1309, y: 849 }

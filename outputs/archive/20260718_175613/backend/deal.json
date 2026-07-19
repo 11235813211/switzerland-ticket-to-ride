@@ -1,0 +1,238 @@
+{
+  "config": {
+    "tickets_per_player": 5,
+    "tickets_min": 2,
+    "draw_tickets": 3,
+    "draw_tickets_min": 1
+  },
+  "players": [
+    "Elaina",
+    "Julie",
+    "Trent"
+  ],
+  "ticket_map": {
+    "Elaina": [
+      90,
+      72,
+      80,
+      31,
+      7
+    ],
+    "Julie": [
+      65,
+      51,
+      88,
+      87,
+      53
+    ],
+    "Trent": [
+      59,
+      1,
+      12,
+      79,
+      45
+    ]
+  },
+  "deck": [
+    29,
+    70,
+    77,
+    85,
+    75,
+    73,
+    97,
+    0,
+    16,
+    98,
+    26,
+    71,
+    23,
+    55,
+    78,
+    13,
+    63,
+    43,
+    83,
+    30,
+    32,
+    25,
+    96,
+    41,
+    99,
+    22,
+    50,
+    42,
+    38,
+    94,
+    82,
+    40,
+    62,
+    14,
+    67,
+    57,
+    52,
+    95,
+    34,
+    89,
+    28,
+    84,
+    68,
+    17,
+    54,
+    64,
+    36,
+    81,
+    11,
+    69,
+    20,
+    60,
+    48,
+    46,
+    47,
+    6,
+    15,
+    91,
+    5,
+    3,
+    19,
+    37,
+    2,
+    56,
+    58,
+    4,
+    27,
+    100,
+    33,
+    76,
+    44,
+    74,
+    24,
+    93,
+    35,
+    10,
+    18,
+    21,
+    61,
+    86,
+    49,
+    66,
+    39,
+    9,
+    92,
+    8
+  ],
+  "set_aside": [],
+  "ticket_details": {
+    "Elaina": [
+      {
+        "display_num": 1,
+        "board_index": 90,
+        "from": "Olten",
+        "to": "Lausanne",
+        "points": 11
+      },
+      {
+        "display_num": 2,
+        "board_index": 72,
+        "from": "Biasca",
+        "to": "Winterthur",
+        "points": 10
+      },
+      {
+        "display_num": 3,
+        "board_index": 80,
+        "from": "Freiburg",
+        "to": "Baden",
+        "points": 9
+      },
+      {
+        "display_num": 4,
+        "board_index": 31,
+        "from": "Locarno",
+        "to": "Winterthur",
+        "points": 11
+      },
+      {
+        "display_num": 5,
+        "board_index": 7,
+        "from": "Vevey",
+        "to": "Luzern",
+        "points": 11
+      }
+    ],
+    "Julie": [
+      {
+        "display_num": 1,
+        "board_index": 65,
+        "from": "Chur",
+        "to": "Kreuzlingen",
+        "points": 9
+      },
+      {
+        "display_num": 2,
+        "board_index": 51,
+        "from": "St. Moritz",
+        "to": "Rapperswil-Jona",
+        "points": 10
+      },
+      {
+        "display_num": 3,
+        "board_index": 88,
+        "from": "Porrentruy",
+        "to": "Schaffhausen",
+        "points": 10
+      },
+      {
+        "display_num": 4,
+        "board_index": 87,
+        "from": "Porrentruy",
+        "to": "Meiringen",
+        "points": 9
+      },
+      {
+        "display_num": 5,
+        "board_index": 53,
+        "from": "St. Moritz",
+        "to": "Altdorf",
+        "points": 8
+      }
+    ],
+    "Trent": [
+      {
+        "display_num": 1,
+        "board_index": 59,
+        "from": "Zernez",
+        "to": "Bellinzona",
+        "points": 9
+      },
+      {
+        "display_num": 2,
+        "board_index": 1,
+        "from": "Geneva",
+        "to": "Zurich",
+        "points": 19
+      },
+      {
+        "display_num": 3,
+        "board_index": 12,
+        "from": "Martigny",
+        "to": "Biel",
+        "points": 10
+      },
+      {
+        "display_num": 4,
+        "board_index": 79,
+        "from": "Glarus",
+        "to": "Bern",
+        "points": 11
+      },
+      {
+        "display_num": 5,
+        "board_index": 45,
+        "from": "Rheinwald",
+        "to": "Valsot",
+        "points": 7
+      }
+    ]
+  }
+}
