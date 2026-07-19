@@ -42,34 +42,6 @@ change the player count — there is no separate count setting.
 (`Trent` → `Trent.html`), and they are what you type at the CLI. Use single
 words with no spaces or accents.
 
-**Limits.** The Switzerland board has **101 tickets**. `tickets × players` must
-not exceed that, so the deal fails fast if you ask for too many. Everything left
-over becomes the draw deck.
-
-### Using a different config file
-
-To keep separate setups (e.g. a 2-player and a 5-player game), copy the file and
-pass it with `--config`:
-
-```bash
-cp configs/switzerland/swiss_config.yaml configs/switzerland/five_player.yaml
-# edit the copy, then:
-python -m src.switzerland.main --config configs/switzerland/five_player.yaml
-```
-
-The path is relative to the project root (or absolute). `--config` works on both
-`src.switzerland.main` and `src.switzerland.random_deal`; if you omit it, both
-default to `configs/switzerland/swiss_config.yaml`.
-
-**`host` has no `--config` flag.** The config is snapshotted into
-`deal.json` when the deal is made, so `host` reads its settings from the run
-folder. To change a setting you re-deal — you can't swap configs mid-game.
-
-**Configs are standalone — there is no inheritance.** The file you pass is read
-on its own; it does *not* merge with `configs/base_config.yaml`. (That file
-belongs to the separate USA optimizer under [src/core/](src/core/) and is
-ignored by the Switzerland game.) Every key you want must be present in the file
-you pass, though all of them except `players` fall back to a built-in default:
 
 | Key | Default if omitted |
 |-----|--------------------|
@@ -80,24 +52,20 @@ you pass, though all of them except `players` fall back to a built-in default:
 | `draw_tickets_min` | `1` |
 | `board` | `boards/switzerland.yaml` |
 
-**Choosing a board.** An optional `board:` key selects the ticket deck, resolved
-relative to `data/`:
-
-```yaml
-board: boards/switzerland.yaml   # 101 tickets (default)
-```
-
-Available boards are in [data/boards/](data/boards/). If the path doesn't exist
-the code silently falls back to `data/boards/switzerland.yaml`, so a typo here
-looks like the board setting was ignored rather than raising an error.
-
----
 
 ## 3. Run a game
-
+If you want to use the default game, ("configs/switzerland/swiss_config.yaml") then use the following. Otherwise, specify it in the second command.
 ```bash
+# Base config
 python -m src.switzerland.main
 ```
+
+```bash
+# Custom config
+# Replace ENTER_FILE_NAME_HERE with your .yaml config!
+python -m src.switzerland.main --config configs/switzerland/ENTER_FILE_NAME_HERE.yaml
+```
+
 
 This deals, writes an output folder, and starts the live server in one step.
 
@@ -107,39 +75,11 @@ This deals, writes an output folder, and starts the live server in one step.
 | `--seed` | RNG seed — same seed reproduces the same deal | random |
 | `--port` | HTTP port | `8844` |
 
-```bash
-# 5-player game on a different port
-python -m src.switzerland.main --config configs/switzerland/five_player.yaml --port 9000
 
-# Reproducible deal for testing
-python -m src.switzerland.main --seed 42
-```
-
-On startup it prints a URL per player:
-
-```
-Players: Trent, Julie, Courtney
-Live server started: http://192.168.1.42:8844/
-Trent:    http://192.168.1.42:8844/Trent.html
-Julie:    http://192.168.1.42:8844/Julie.html
-Courtney: http://192.168.1.42:8844/Courtney.html
-```
+On startup it prints a URL per player.
 
 Send each player their own link (same Wi-Fi required). Each page shows only that
 player's tickets drawn on the board, and refreshes itself when you run `update`.
-
-### Running the two halves separately
-
-```bash
-python -m src.switzerland.random_deal              # deal only
-python -m src.switzerland.host                     # host the most recent run
-python -m src.switzerland.host --dir outputs/20260718_152926
-```
-
-`host` with no `--dir` picks the newest folder in `outputs/` that has a `live/`
-subfolder — useful for resuming after a crash or closing the terminal.
-
----
 
 ## 4. The game loop
 
